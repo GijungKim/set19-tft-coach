@@ -1,0 +1,53 @@
+{
+ "meta": {
+  "round": "3-5",
+  "level": 7,
+  "gold": 42,
+  "xp": "0/60",
+  "shop": [
+   "Ezreal 2g",
+   "Elise 1g",
+   "Malzahar 3g",
+   "Lux 2g"
+  ],
+  "shop_names": [
+   "Ezreal",
+   "Elise",
+   "Malzahar",
+   "Lux"
+  ],
+  "status": "planning",
+  "updated": "12:00:00"
+ },
+ "plan": {
+  "action": "BUY",
+  "buy": [
+   "Ezreal"
+  ],
+  "sell": [],
+  "in": [],
+  "out": [],
+  "carry": "",
+  "items": {},
+  "front": []
+ },
+ "notes": [
+  "Ezreal: completes 2-star (tracked 2 copies)",
+  "XP 0/60 toward next level",
+  "complete the star-up first, then back to saving",
+  "buy calls use tracked buys (shop-diff inference; fast reroll buys can be missed)",
+  "bench/board names unverified - coach uses shop + tracked buys only"
+ ],
+ "model": {
+  "action": "save",
+  "buy": [],
+  "sell": [],
+  "in": [],
+  "out": [],
+  "carry": "Ezreal",
+  "items": {},
+  "front": []
+ },
+ "think": "Synthetic sample assembled from a real OCR frame and the rules unit test; not a live capture.",
+ "raw": ""
+}

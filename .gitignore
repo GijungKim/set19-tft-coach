@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+poc/live-plan.json
+poc/roster-state.json
+poc/capture-request
+poc/stop-watch
+poc/*.log
+poc/windows.txt
+poc/tasks.txt
+capture.png
+*.log
